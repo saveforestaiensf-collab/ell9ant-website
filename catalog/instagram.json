@@ -1,0 +1,249 @@
+[
+  {
+    "id": "ig-DgS8Ey5jlQO",
+    "name": {
+      "en": "Reversible puffer jacket",
+      "ar": "سترة هِلي هانسن مبطّنة بوجهين"
+    },
+    "brand": "Helly Hansen",
+    "category": "Jackets & Outdoor",
+    "colour": "Black",
+    "price": 10000,
+    "sizes": [
+      "XL"
+    ],
+    "stock": {
+      "XL": 1
+    },
+    "description": {
+      "en": "",
+      "ar": ""
+    },
+    "condition": "10/10",
+    "measurements": "",
+    "images": [
+      "/products/instagram/DgS8Ey5jlQO.webp",
+      "/products/instagram/DgS8Ey5jlQO-2.webp",
+      "/products/instagram/DgS8Ey5jlQO-3.webp"
+    ],
+    "published": true,
+    "sample": false,
+    "verified": true,
+    "sourcePost": "https://www.instagram.com/ell9ant/p/DgS8Ey5jlQO/"
+  },
+  {
+    "id": "ig-DgQjQfTji69",
+    "name": {
+      "en": "Embroidered navy trousers",
+      "ar": "سروال تومي هيلفيغر كحلي مطرّز"
+    },
+    "brand": "Tommy Hilfiger",
+    "category": "Trousers",
+    "colour": "Navy",
+    "price": 5000,
+    "sizes": [
+      "M"
+    ],
+    "stock": {
+      "M": 1
+    },
+    "description": {
+      "en": "",
+      "ar": ""
+    },
+    "condition": "10/10",
+    "measurements": "",
+    "images": [
+      "/products/instagram/DgQjQfTji69.webp"
+    ],
+    "published": true,
+    "sample": false,
+    "verified": true,
+    "sourcePost": "https://www.instagram.com/ell9ant/p/DgQjQfTji69/"
+  },
+  {
+    "id": "ig-DgQiwiIDv-C",
+    "name": {
+      "en": "Colour-block hooded jacket",
+      "ar": "سترة تومي هيلفيغر بقبعة وألوان متباينة"
+    },
+    "brand": "Tommy Hilfiger",
+    "category": "Jackets & Outdoor",
+    "colour": "White / navy",
+    "price": 7000,
+    "sizes": [
+      "M"
+    ],
+    "stock": {
+      "M": 1
+    },
+    "description": {
+      "en": "",
+      "ar": ""
+    },
+    "condition": "10/10",
+    "measurements": "",
+    "images": [
+      "/products/instagram/DgQiwiIDv-C.webp",
+      "/products/instagram/DgQiwiIDv-C-2.webp",
+      "/products/instagram/DgQiwiIDv-C-3.webp"
+    ],
+    "published": true,
+    "sample": false,
+    "verified": true,
+    "sourcePost": "https://www.instagram.com/ell9ant/p/DgQiwiIDv-C/"
+  },
+  {
+    "id": "ig-DgQcUJxjrMh",
+    "name": {
+      "en": "Crest quilted jacket",
+      "ar": "سترة رالف لورين مبطّنة بشعار مطرّز"
+    },
+    "brand": "Ralph Lauren",
+    "category": "Jackets & Outdoor",
+    "colour": "Navy",
+    "price": 9000,
+    "sizes": [
+      "M"
+    ],
+    "stock": {
+      "M": 1
+    },
+    "description": {
+      "en": "",
+      "ar": ""
+    },
+    "condition": "10/10",
+    "measurements": "",
+    "images": [
+      "/products/instagram/DgQcUJxjrMh.webp",
+      "/products/instagram/DgQcUJxjrMh-2.webp"
+    ],
+    "published": true,
+    "sample": false,
+    "verified": true,
+    "sourcePost": "https://www.instagram.com/ell9ant/p/DgQcUJxjrMh/"
+  },
+  {
+    "id": "ig-DV4-t3tiH7H",
+    "name": {
+      "en": "Olive jacket with patterned lining",
+      "ar": "سترة بوتيغا زيتونية ببطانة منقوشة"
+    },
+    "brand": "Bottega",
+    "category": "Jackets & Outdoor",
+    "colour": "Olive",
+    "price": 7000,
+    "sizes": [
+      "L"
+    ],
+    "stock": {
+      "L": 0
+    },
+    "description": {
+      "en": "",
+      "ar": ""
+    },
+    "condition": "10/10",
+    "measurements": "",
+    "images": [
+      "/products/instagram/DV4-t3tiH7H.webp"
+    ],
+    "published": true,
+    "sample": false,
+    "verified": true,
+    "sourcePost": "https://www.instagram.com/ell9ant/p/DV4-t3tiH7H/",
+    "stockPaused": true
+  },
+  {
+    "id": "ig-DUePcNxjlKu",
+    "name": {
+      "en": "Silver Scorpion jacket",
+      "ar": "سترة موفي ستار الفضية بنقشة العقرب"
+    },
+    "brand": "Movie Star",
+    "category": "Jackets & Outdoor",
+    "colour": "Silver",
+    "price": 16000,
+    "sizes": [
+      "L/M"
+    ],
+    "stock": {
+      "L/M": 0
+    },
+    "description": {
+      "en": "",
+      "ar": ""
+    },
+    "condition": "10/10",
+    "measurements": "",
+    "images": [
+      "/products/instagram/DUePcNxjlKu.webp"
+    ],
+    "published": true,
+    "sample": false,
+    "verified": true,
+    "sourcePost": "https://www.instagram.com/ell9ant/p/DUePcNxjlKu/",
+    "stockPaused": true
+  },
+  {
+    "id": "ig-DgVws__jolt",
+    "name": {
+      "en": "Contrast-collar denim jacket",
+      "ar": "سترة جينز فانس بياقة متباينة"
+    },
+    "brand": "Vans",
+    "category": "Jackets & Outdoor",
+    "colour": "White",
+    "price": null,
+    "sizes": [
+      "M"
+    ],
+    "stock": {
+      "M": 0
+    },
+    "description": {
+      "en": "",
+      "ar": ""
+    },
+    "condition": "",
+    "measurements": "",
+    "images": [
+      "/products/instagram/DgVws__jolt.webp"
+    ],
+    "published": false,
+    "sample": false,
+    "verified": false,
+    "sourcePost": "https://www.instagram.com/ell9ant/p/DgVws__jolt/"
+  },
+  {
+    "id": "ig-DXkhI70Damo",
+    "name": {
+      "en": "Equestrian-print jacket",
+      "ar": "سترة رالف لورين بنقشة الفروسية"
+    },
+    "brand": "Ralph Lauren",
+    "category": "Jackets & Outdoor",
+    "colour": "Ochre / red",
+    "price": null,
+    "sizes": [
+      "L"
+    ],
+    "stock": {
+      "L": 0
+    },
+    "description": {
+      "en": "",
+      "ar": ""
+    },
+    "condition": "10/10",
+    "measurements": "",
+    "images": [
+      "/products/instagram/DXkhI70Damo.webp"
+    ],
+    "published": false,
+    "sample": false,
+    "verified": false,
+    "sourcePost": "https://www.instagram.com/ell9ant/p/DXkhI70Damo/"
+  }
+]

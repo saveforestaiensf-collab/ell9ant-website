@@ -1,0 +1,607 @@
+{
+  "schemaVersion": 1,
+  "status": "draft_not_for_publication",
+  "sourceUrl": "https://chatgpt.com/share/6b0d815e-499c-83e9-9c92-8a304154d2bb",
+  "sourceType": "Prior assistant descriptions in user-supplied shared chat; original photos unavailable in shared view",
+  "extractedOn": "2026-11-30",
+  "notes": [
+    "31 distinct descriptive entries; not a verified inventory count.",
+    "Earlier batches mention Columbia, Fjällräven, Tommy Hilfiger and The North Face without enough detail to identify additional unique products.",
+    "Repeated Columbia electric-blue jacket and Umbro multicolour sweatshirt descriptions have been merged.",
+    "All brands, sizes, colours and model names require verification against original items; no authenticity claims established.",
+    "Prices, quantities, condition, measurements and original photos are missing. Null prices must never be treated as zero.",
+    "English and Arabic names are draft translations, not user-approved listing copy."
+  ],
+  "products": [
+    {
+      "draftId": "ELL-DRAFT-001",
+      "brand": "Arc’teryx",
+      "name": {
+        "en": "T-shirt",
+        "ar": "تيشرت"
+      },
+      "category": "T-shirts",
+      "colour": null,
+      "labelSize": "L",
+      "currency": "DZD",
+      "price": null,
+      "stockQuantity": null,
+      "condition": null,
+      "measurements": null,
+      "images": [],
+      "published": false,
+      "verificationStatus": "needs_original_photos_and_owner_review"
+    },
+    {
+      "draftId": "ELL-DRAFT-002",
+      "brand": "Arc’teryx",
+      "name": {
+        "en": "Outdoor trousers",
+        "ar": "سروال للأنشطة الخارجية"
+      },
+      "category": "Trousers",
+      "colour": null,
+      "labelSize": null,
+      "currency": "DZD",
+      "price": null,
+      "stockQuantity": null,
+      "condition": null,
+      "measurements": null,
+      "images": [],
+      "published": false,
+      "verificationStatus": "needs_original_photos_and_owner_review"
+    },
+    {
+      "draftId": "ELL-DRAFT-003",
+      "brand": "Gucci",
+      "name": {
+        "en": "Long-sleeve polo",
+        "ar": "بولو بأكمام طويلة"
+      },
+      "category": "Polos",
+      "colour": "Ecru",
+      "labelSize": "M",
+      "currency": "DZD",
+      "price": null,
+      "stockQuantity": null,
+      "condition": null,
+      "measurements": null,
+      "images": [],
+      "published": false,
+      "verificationStatus": "needs_original_photos_and_owner_review"
+    },
+    {
+      "draftId": "ELL-DRAFT-004",
+      "brand": "Carhartt",
+      "name": {
+        "en": "Loose-fit Henley",
+        "ar": "قميص هينلي بقصة واسعة"
+      },
+      "category": "Tops",
+      "colour": "Grey",
+      "labelSize": "L",
+      "currency": "DZD",
+      "price": null,
+      "stockQuantity": null,
+      "condition": null,
+      "measurements": null,
+      "images": [],
+      "published": false,
+      "verificationStatus": "needs_original_photos_and_owner_review"
+    },
+    {
+      "draftId": "ELL-DRAFT-005",
+      "brand": "Schöffel",
+      "name": {
+        "en": "Venturi outdoor jacket",
+        "ar": "سترة فينتوري للأنشطة الخارجية"
+      },
+      "category": "Jackets & Outdoor",
+      "colour": "Anise green",
+      "labelSize": null,
+      "currency": "DZD",
+      "price": null,
+      "stockQuantity": null,
+      "condition": null,
+      "measurements": null,
+      "images": [],
+      "published": false,
+      "verificationStatus": "needs_original_photos_and_owner_review"
+    },
+    {
+      "draftId": "ELL-DRAFT-006",
+      "brand": "Lacoste Sport",
+      "name": {
+        "en": "Zip-up hoodie",
+        "ar": "هودي بسحاب"
+      },
+      "category": "Hoodies",
+      "colour": "Navy",
+      "labelSize": null,
+      "currency": "DZD",
+      "price": null,
+      "stockQuantity": null,
+      "condition": null,
+      "measurements": null,
+      "images": [],
+      "published": false,
+      "verificationStatus": "needs_original_photos_and_owner_review"
+    },
+    {
+      "draftId": "ELL-DRAFT-007",
+      "brand": "Helly Hansen",
+      "name": {
+        "en": "Helly Tech outdoor jacket",
+        "ar": "سترة هيلي تيك للأنشطة الخارجية"
+      },
+      "category": "Jackets & Outdoor",
+      "colour": "Red",
+      "labelSize": "L",
+      "currency": "DZD",
+      "price": null,
+      "stockQuantity": null,
+      "condition": null,
+      "measurements": null,
+      "images": [],
+      "published": false,
+      "verificationStatus": "needs_original_photos_and_owner_review"
+    },
+    {
+      "draftId": "ELL-DRAFT-008",
+      "brand": "Stone Island",
+      "name": {
+        "en": "Hoodie",
+        "ar": "هودي"
+      },
+      "category": "Hoodies",
+      "colour": "Heather grey",
+      "labelSize": null,
+      "currency": "DZD",
+      "price": null,
+      "stockQuantity": null,
+      "condition": null,
+      "measurements": null,
+      "images": [],
+      "published": false,
+      "verificationStatus": "needs_original_photos_and_owner_review"
+    },
+    {
+      "draftId": "ELL-DRAFT-009",
+      "brand": "Stone Island",
+      "name": {
+        "en": "Sweatshirt",
+        "ar": "سويت شيرت"
+      },
+      "category": "Sweatshirts",
+      "colour": "Navy",
+      "labelSize": null,
+      "currency": "DZD",
+      "price": null,
+      "stockQuantity": null,
+      "condition": null,
+      "measurements": null,
+      "images": [],
+      "published": false,
+      "verificationStatus": "needs_original_photos_and_owner_review"
+    },
+    {
+      "draftId": "ELL-DRAFT-010",
+      "brand": "Ellesse",
+      "name": {
+        "en": "Embroidered-logo sweatshirt",
+        "ar": "سويت شيرت بشعار مطرز"
+      },
+      "category": "Sweatshirts",
+      "colour": "Cream",
+      "labelSize": null,
+      "currency": "DZD",
+      "price": null,
+      "stockQuantity": null,
+      "condition": null,
+      "measurements": null,
+      "images": [],
+      "published": false,
+      "verificationStatus": "needs_original_photos_and_owner_review"
+    },
+    {
+      "draftId": "ELL-DRAFT-011",
+      "brand": "Caterpillar",
+      "name": {
+        "en": "Cargo-pocket sweatshirt",
+        "ar": "سويت شيرت بجيب كارجو"
+      },
+      "category": "Sweatshirts",
+      "colour": "Camel with black pocket",
+      "labelSize": null,
+      "currency": "DZD",
+      "price": null,
+      "stockQuantity": null,
+      "condition": null,
+      "measurements": null,
+      "images": [],
+      "published": false,
+      "verificationStatus": "needs_original_photos_and_owner_review"
+    },
+    {
+      "draftId": "ELL-DRAFT-012",
+      "brand": "Fila",
+      "name": {
+        "en": "Mini-logo sweatshirt",
+        "ar": "سويت شيرت بشعار صغير"
+      },
+      "category": "Sweatshirts",
+      "colour": "Charcoal",
+      "labelSize": null,
+      "currency": "DZD",
+      "price": null,
+      "stockQuantity": null,
+      "condition": null,
+      "measurements": null,
+      "images": [],
+      "published": false,
+      "verificationStatus": "needs_original_photos_and_owner_review"
+    },
+    {
+      "draftId": "ELL-DRAFT-013",
+      "brand": "Woolrich John Rich & Bros.",
+      "name": {
+        "en": "Hooded outdoor jacket",
+        "ar": "سترة خارجية بغطاء رأس"
+      },
+      "category": "Jackets & Outdoor",
+      "colour": "Red",
+      "labelSize": "XL",
+      "currency": "DZD",
+      "price": null,
+      "stockQuantity": null,
+      "condition": null,
+      "measurements": null,
+      "images": [],
+      "published": false,
+      "verificationStatus": "needs_original_photos_and_owner_review"
+    },
+    {
+      "draftId": "ELL-DRAFT-014",
+      "brand": "Regatta",
+      "name": {
+        "en": "Adventure Tech softshell jacket",
+        "ar": "سترة سوفت شيل أدفنتشر تيك"
+      },
+      "category": "Jackets & Outdoor",
+      "colour": "Black with fluorescent green details",
+      "labelSize": null,
+      "currency": "DZD",
+      "price": null,
+      "stockQuantity": null,
+      "condition": null,
+      "measurements": null,
+      "images": [],
+      "published": false,
+      "verificationStatus": "needs_original_photos_and_owner_review"
+    },
+    {
+      "draftId": "ELL-DRAFT-015",
+      "brand": "Regatta",
+      "name": {
+        "en": "X-ert softshell jacket",
+        "ar": "سترة سوفت شيل إكس إيرت"
+      },
+      "category": "Jackets & Outdoor",
+      "colour": "Red and grey",
+      "labelSize": null,
+      "currency": "DZD",
+      "price": null,
+      "stockQuantity": null,
+      "condition": null,
+      "measurements": null,
+      "images": [],
+      "published": false,
+      "verificationStatus": "needs_original_photos_and_owner_review"
+    },
+    {
+      "draftId": "ELL-DRAFT-016",
+      "brand": "Jack Wolfskin",
+      "name": {
+        "en": "Outdoor jacket",
+        "ar": "سترة للأنشطة الخارجية"
+      },
+      "category": "Jackets & Outdoor",
+      "colour": "Red, black and yellow",
+      "labelSize": "M",
+      "currency": "DZD",
+      "price": null,
+      "stockQuantity": null,
+      "condition": null,
+      "measurements": null,
+      "images": [],
+      "published": false,
+      "verificationStatus": "needs_original_photos_and_owner_review"
+    },
+    {
+      "draftId": "ELL-DRAFT-017",
+      "brand": "Jack Wolfskin",
+      "name": {
+        "en": "Travel jacket",
+        "ar": "سترة ترافل"
+      },
+      "category": "Jackets & Outdoor",
+      "colour": "Burgundy",
+      "labelSize": null,
+      "currency": "DZD",
+      "price": null,
+      "stockQuantity": null,
+      "condition": null,
+      "measurements": null,
+      "images": [],
+      "published": false,
+      "verificationStatus": "needs_original_photos_and_owner_review"
+    },
+    {
+      "draftId": "ELL-DRAFT-018",
+      "brand": "Columbia",
+      "name": {
+        "en": "Omni-Tech / Omni-Heat jacket",
+        "ar": "سترة أومني تيك / أومني هيت"
+      },
+      "category": "Jackets & Outdoor",
+      "colour": "Electric blue",
+      "labelSize": null,
+      "currency": "DZD",
+      "price": null,
+      "stockQuantity": null,
+      "condition": null,
+      "measurements": null,
+      "images": [],
+      "published": false,
+      "verificationStatus": "needs_original_photos_and_owner_review"
+    },
+    {
+      "draftId": "ELL-DRAFT-019",
+      "brand": "Rab",
+      "name": {
+        "en": "Half-zip fleece",
+        "ar": "فليس بنصف سحاب"
+      },
+      "category": "Fleece",
+      "colour": "Blue",
+      "labelSize": "XXL",
+      "currency": "DZD",
+      "price": null,
+      "stockQuantity": null,
+      "condition": null,
+      "measurements": null,
+      "images": [],
+      "published": false,
+      "verificationStatus": "needs_original_photos_and_owner_review"
+    },
+    {
+      "draftId": "ELL-DRAFT-020",
+      "brand": "Tommy Hilfiger",
+      "name": {
+        "en": "TOMMY-logo sweatshirt",
+        "ar": "سويت شيرت بشعار TOMMY"
+      },
+      "category": "Sweatshirts",
+      "colour": "Navy",
+      "labelSize": null,
+      "currency": "DZD",
+      "price": null,
+      "stockQuantity": null,
+      "condition": null,
+      "measurements": null,
+      "images": [],
+      "published": false,
+      "verificationStatus": "needs_original_photos_and_owner_review"
+    },
+    {
+      "draftId": "ELL-DRAFT-021",
+      "brand": "Tommy Hilfiger",
+      "name": {
+        "en": "HILFIGER-logo sweatshirt",
+        "ar": "سويت شيرت بشعار HILFIGER"
+      },
+      "category": "Sweatshirts",
+      "colour": "Petrol blue",
+      "labelSize": null,
+      "currency": "DZD",
+      "price": null,
+      "stockQuantity": null,
+      "condition": null,
+      "measurements": null,
+      "images": [],
+      "published": false,
+      "verificationStatus": "needs_original_photos_and_owner_review"
+    },
+    {
+      "draftId": "ELL-DRAFT-022",
+      "brand": "Lacoste",
+      "name": {
+        "en": "Striped long-sleeve polo",
+        "ar": "بولو مخطط بأكمام طويلة"
+      },
+      "category": "Polos",
+      "colour": null,
+      "labelSize": "7",
+      "currency": "DZD",
+      "price": null,
+      "stockQuantity": null,
+      "condition": null,
+      "measurements": null,
+      "images": [],
+      "published": false,
+      "verificationStatus": "needs_original_photos_and_owner_review"
+    },
+    {
+      "draftId": "ELL-DRAFT-023",
+      "brand": "Umbro",
+      "name": {
+        "en": "Retro multicolour striped sweatshirt",
+        "ar": "سويت شيرت ريترو بخطوط متعددة الألوان"
+      },
+      "category": "Sweatshirts",
+      "colour": "Multicolour",
+      "labelSize": null,
+      "currency": "DZD",
+      "price": null,
+      "stockQuantity": null,
+      "condition": null,
+      "measurements": null,
+      "images": [],
+      "published": false,
+      "verificationStatus": "needs_original_photos_and_owner_review"
+    },
+    {
+      "draftId": "ELL-DRAFT-024",
+      "brand": "L.L.Bean",
+      "name": {
+        "en": "Button-collar sweatshirt with tartan details",
+        "ar": "سويت شيرت بياقة بأزرار وتفاصيل تارتان"
+      },
+      "category": "Sweatshirts",
+      "colour": "Forest green",
+      "labelSize": null,
+      "currency": "DZD",
+      "price": null,
+      "stockQuantity": null,
+      "condition": null,
+      "measurements": null,
+      "images": [],
+      "published": false,
+      "verificationStatus": "needs_original_photos_and_owner_review"
+    },
+    {
+      "draftId": "ELL-DRAFT-025",
+      "brand": "Nike",
+      "name": {
+        "en": "Bayer zip-up hoodie",
+        "ar": "هودي باير بسحاب"
+      },
+      "category": "Hoodies",
+      "colour": "Red",
+      "labelSize": null,
+      "currency": "DZD",
+      "price": null,
+      "stockQuantity": null,
+      "condition": null,
+      "measurements": null,
+      "images": [],
+      "published": false,
+      "verificationStatus": "needs_original_photos_and_owner_review"
+    },
+    {
+      "draftId": "ELL-DRAFT-026",
+      "brand": "McNeal Sports Division",
+      "name": {
+        "en": "Long-sleeve rugby polo",
+        "ar": "بولو رغبي بأكمام طويلة"
+      },
+      "category": "Polos",
+      "colour": "Burgundy",
+      "labelSize": null,
+      "currency": "DZD",
+      "price": null,
+      "stockQuantity": null,
+      "condition": null,
+      "measurements": null,
+      "images": [],
+      "published": false,
+      "verificationStatus": "needs_original_photos_and_owner_review"
+    },
+    {
+      "draftId": "ELL-DRAFT-027",
+      "brand": "Arnold Palmer",
+      "name": {
+        "en": "Long-sleeve polo",
+        "ar": "بولو بأكمام طويلة"
+      },
+      "category": "Polos",
+      "colour": "Charcoal black",
+      "labelSize": "L",
+      "currency": "DZD",
+      "price": null,
+      "stockQuantity": null,
+      "condition": null,
+      "measurements": null,
+      "images": [],
+      "published": false,
+      "verificationStatus": "needs_original_photos_and_owner_review"
+    },
+    {
+      "draftId": "ELL-DRAFT-028",
+      "brand": "Paul & Shark Yachting",
+      "name": {
+        "en": "Bomber jacket",
+        "ar": "سترة بومبر"
+      },
+      "category": "Jackets & Outdoor",
+      "colour": "Beige",
+      "labelSize": "XL",
+      "currency": "DZD",
+      "price": null,
+      "stockQuantity": null,
+      "condition": null,
+      "measurements": null,
+      "images": [],
+      "published": false,
+      "verificationStatus": "needs_original_photos_and_owner_review",
+      "materialNote": "Prior assistant described label as 100% silk; not independently verified."
+    },
+    {
+      "draftId": "ELL-DRAFT-029",
+      "brand": "Tommy Hilfiger",
+      "name": {
+        "en": "Anchor Est. 1985 hoodie",
+        "ar": "هودي أنكور Est. 1985"
+      },
+      "category": "Hoodies",
+      "colour": "Heather grey",
+      "labelSize": null,
+      "currency": "DZD",
+      "price": null,
+      "stockQuantity": null,
+      "condition": null,
+      "measurements": null,
+      "images": [],
+      "published": false,
+      "verificationStatus": "needs_original_photos_and_owner_review"
+    },
+    {
+      "draftId": "ELL-DRAFT-030",
+      "brand": "The North Face",
+      "name": {
+        "en": "Multicolour graphic hoodie",
+        "ar": "هودي برسومات متعددة الألوان"
+      },
+      "category": "Hoodies",
+      "colour": "White",
+      "labelSize": null,
+      "currency": "DZD",
+      "price": null,
+      "stockQuantity": null,
+      "condition": null,
+      "measurements": null,
+      "images": [],
+      "published": false,
+      "verificationStatus": "needs_original_photos_and_owner_review"
+    },
+    {
+      "draftId": "ELL-DRAFT-031",
+      "brand": "The North Face",
+      "name": {
+        "en": "Zip-up hoodie",
+        "ar": "هودي بسحاب"
+      },
+      "category": "Hoodies",
+      "colour": "Royal blue",
+      "labelSize": null,
+      "currency": "DZD",
+      "price": null,
+      "stockQuantity": null,
+      "condition": null,
+      "measurements": null,
+      "images": [],
+      "published": false,
+      "verificationStatus": "needs_original_photos_and_owner_review"
+    }
+  ]
+}

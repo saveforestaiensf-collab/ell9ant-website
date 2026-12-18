@@ -1,0 +1,23 @@
+{
+  "firestore": {
+    "database": "ell9ant",
+    "edition": "enterprise",
+    "dataAccessMode": "FIRESTORE_NATIVE",
+    "location": "europe-west9",
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "auth": {
+    "providers": {
+      "anonymous": false,
+      "emailPassword": false,
+      "googleSignIn": {
+        "oAuthBrandDisplayName": "ELL9ANT Store Studio",
+        "supportEmail": "saveforestaiensf@gmail.com",
+        "authorizedRedirectUris": [
+          "https://ell9ant-store.firebaseapp.com/__/auth/handler"
+        ]
+      }
+    }
+  }
+}
